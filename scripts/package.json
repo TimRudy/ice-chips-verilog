@@ -27,7 +27,7 @@
   "private": true,
   "type": "module",
   "devDependencies": {
-    "editorconfig": "^3.0.2",
+    "editorconfig": "^4.0.1",
     "npm-run-all2": "^9.0.1",
     "walk-sync": "^4.0.2"
   },
